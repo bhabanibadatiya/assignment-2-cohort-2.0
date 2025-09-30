@@ -1,0 +1,44 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    background-image: url(https://images.unsplash.com/photo-1757708944594-3c0838f945ce?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    text-align: right;
+    background-size: cover;
+    height: 100%;
+    background-position: center;
+}
+h1{
+    padding-top: 200px;
+    padding-right: 80px;
+    font-weight: 900;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;;
+    font-size: 70px;
+    text-transform: uppercase;
+}
+p{
+    font-size: 70PX;
+    font-weight: 900;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+    padding-right: 230px;
+    text-transform: uppercase;
+}
+button{
+    background-color: darkorange;
+    margin-right: 235px;
+    text-align: center;
+    font-size: 30px;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;;
+    font-weight: 500;
+    border: 2px solid black;
+    border-radius: 25px;
+    width: 150px;
+
+}
